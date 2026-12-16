@@ -1,6 +1,6 @@
 # Hey 👋 I’m Manuvikash
 
-<!--weather-start-->I live in San Jose, CA — it's 45°F now. Have a good Tuesday!<!--weather-end-->
+<!--weather-start-->I live in San Jose, CA — it's 58°F now. Have a good Wednesday!<!--weather-end-->
 
 ---
 
